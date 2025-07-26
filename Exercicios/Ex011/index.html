@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medidas em HTML5</title>
+</head>
+<body>
+    <h1>Imagens Dinamicas</h1>
+    <p>Tente  abrir esse site em varios dispositivos diferentes
+        ou simplismente diminua o tamanho do navegador
+    </p>
+    <picture>
+        <source media="(max-width: 750px   )" srcset="Imagens/foto-p.png" type="image/png">
+        <source media="(max-width: 1050px )" srcset="Imagens/foto-m.png" type="image/png">
+        <img src="Imagens/foto-g.png" alt="Imagem Flexivel">
+    </picture>
+
+    <h1>Introduzindo Audio</h1>
+    <p>vamos aprender a introduzir adio em HTML5</p>
+    <audio src="midia/Mano_chaba.mp3" controls autoplay></audio>
+    <audio preload="metadata" autoplay controls loop>
+        <source src="midia/Mano_chaba.mp3"  type="audio/mpeg">
+        <source src="midia/Mano_chaba.ogg" type="audio/ogg">
+        <source src="midia/Mano_chaba.wave" type="audio/wave">
+        <p>Infelizmente teu navegador não consegue reproduzir audio</p>
+        <p>Clique aqui para baixar o arquivo em mp3<a href="midia/Mano_chaba.mp3">Clique aqui para baixar o arquivo em mp3</a></p>
+    </audio>
+</body>
+</html>   
