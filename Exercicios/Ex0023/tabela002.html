@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabelas</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+        table{
+            width: 600px;
+            border-collapse: collapse;
+        }
+        td, th{
+            border: 1px solid black;
+            padding: 10px;
+            
+            
+        }
+        thead, tfoot{
+            background-color: gray;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <h1>Uso de tabelas Grandes </h1>
+<!-- 
+    Anatomias para tabelas Grandes:
+     TABLE
+        THEDEAR
+        TR, TD, TH
+        TBODY
+            TR, TD, TH
+        TFOOT
+            TR, TD, TH
+-->
+    <table>
+        <thead>
+            <tr>
+                <th>Estado</th>
+                <th>População</th>
+            </tr>
+           
+        </thead>
+
+        <tbody>
+        <tr>
+            <td>São Paulo</td>
+            <td>45 419 049</td>
+        </tr>
+        <tr>
+            <td>Minas Gerais</td>
+            <td>21 169 791</td>
+        </tr>
+        <tr>
+            <td>Rio De Janeiro</td>
+            <td>17 164 943</td>
+        </tr>
+         
+        </tbody>
+        <tr>
+            <th>Total de Habitantes</th>
+            <th>0000</th>
+        </tr>
+        <tfoot></tfoot>
+
+    </table>
+</body>
+</html>
