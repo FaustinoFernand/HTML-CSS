@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+        table{
+            width: 600px;
+            border-collapse: collapse;
+            position: relative;
+        }
+        td, th{
+            border: 1px solid black;
+            padding: 10px;  
+        }
+        thead, tr, th{
+            position: sticky;
+            top: -1px;
+            background-color: gray ;
+        }
+        thead, tfoot{
+            background-color: gray;
+            color: white;
+        }
+        tbody > tr:nth-child(2n){
+            background-color: lightgray;
+        }
+        tr:mth-child(even){
+            background-color: rgb(228, 228, 228);
+        }
+        div#Conteiner{
+            width: 50vw;
+            overflow-x:auto;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <tbody>
+            <tr>
+                <th>Area</th>
+                <th rowspan="2">Disciplica</th>
+                <th colspan="2">Notas</th>
+                <th>Nota 1</th>
+                <th>Nota 2</th>
+                <th rowspan="2">Media</th>
+                
+            </tr>
+        </tbody>
+    </table>
+    
+</body>
+</html>

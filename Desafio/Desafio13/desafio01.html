@@ -6,22 +6,26 @@
     <title>Desafio</title>
     <style>
         body{
-
+            font-family: Arial, Helvetica, sans-serif;
         }
         table{
-            width: 300px;
+            border-collapse: collapse;
+            font-size: 1.3em;
             
-
+            
         }
-        td{
+        td, td, th{
+            width: 100px;
             border: 1px solid black;
-
+            width: 100px;
+            padding: 20px;
+            text-align: center;
+            
         }
     </style>
 </head>
 <body>
     <table>
-
         <tr>
             <td>1</td>
             <td>2</td>
@@ -32,12 +36,25 @@
             <td>5</td>
             <td>6</td>
             <td>7</td>
-            <td colspan="3">8</td>
         </tr>
-      
+         <tr>
+            <td colspan="3">8</td>
+            <td>9</td>
+        </tr>
+         <tr>
+            <td rowspan="2">10</td>
+            <td colspan="2">11</td>
+            <td>12</td>
+            
+            
+        </tr>
+         <tr>
+            <td>13</td>
+            <td>14</td>
+            <td>15</td>
+        </tr>
 
     </table>
-    
     
 </body>
 </html>

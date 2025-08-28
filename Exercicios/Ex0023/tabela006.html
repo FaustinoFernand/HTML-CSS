@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabelas Responsivas</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+        table{
+            width: 600px;
+            border-collapse: collapse;
+            position: relative;
+        }
+        td, th{
+            border: 1px solid black;
+            padding: 10px;  
+        }
+        thead, tr, th{
+            position: sticky;
+            top: -1px;
+            background-color: gray ;
+        }
+        thead, tfoot{
+            background-color: gray;
+            color: white;
+        }
+        tbody > tr:nth-child(2n){
+            background-color: lightgray;
+        }
+        tr:mth-child(even){
+            background-color: rgb(228, 228, 228);
+        }
+        div#Conteiner{
+            width: 50vw;
+            overflow-x:auto;
+        }
+    </style>
+</head>
+<body>
+    <h1>Tabelas Em telas Pequenas</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio, assumenda provident sint illo unde, doloribus sunt ut, omnis culpa architecto iste voluptatibus repellendus! Ab eveniet nulla distinctio eaque cum vero.</p>
+<div id="Conteiner">
+    <table>
+        <caption>Tabelas Responsivas</caption>
+    
+        <thead>
+            <tr>
+                <th>Produtos</th>
+                <th>Jan</th>
+                <th>Fev</th>
+                <th>Mar</th>
+                <th>Abri</th>
+                <th>Mai</th>
+                <th>Jun</th>
+                <th>Jul</th>
+                <th>Ago</th>
+                <th>Set</th>
+                <th>Out</th>
+                <th>Nov</th>
+                <th>Dez</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Arca</td>
+                <td>02</td>
+                <td>24</td>
+                <td>12</td>
+                <td>03</td>
+                <td>53</td>
+                <td>08</td>
+                <td>05</td>
+                <td>05</td>
+                <td>03</td>
+                <td>01</td>
+                <td>06</td>
+                <td>01</td>
+            </tr>
+    
+            <tr>
+                <td>TV Smart</td>
+                <td>12</td>
+                <td>34</td>
+                <td>00</td>
+                <td>06</td>
+                <td>09</td>
+                <td>12</td>
+                <td>14</td>
+                <td>11</td>
+                <td>19</td>
+                <td>01</td>
+                <td>06</td>
+                <td>01</td>
+            </tr>
+    
+            <tr>
+                <td>Smartphone</td>
+                <td>15</td>
+                <td>33</td>
+                <td>02</td>
+                <td>03</td>
+                <td>53</td>
+                <td>08</td>
+                <td>05</td>
+                <td>05</td>
+                <td>03</td>
+                <td>01</td>
+                <td>06</td>
+                <td>01</td>
+            </tr>
+    
+            <tr>
+                <td>Samsung Galaxy</td>
+                <td>08</td>
+                <td>27</td>
+                <td>12</td>
+                <td>07</td>
+                <td>53</td>
+                <td>07</td>
+                <td>03</td>
+                <td>02</td>
+                <td>03</td>
+                <td>01</td>
+                <td>06</td>
+                <td>01</td>
+            </tr>
+    
+            <tr>
+                <td>Iphone</td>
+                <td>02</td>
+                <td>24</td>
+                <td>12</td>
+                <td>03</td>
+                <td>53</td>
+                <td>08</td>
+                <td>05</td>
+                <td>05</td>
+                <td>03</td>
+                <td>01</td>
+                <td>06</td>
+                <td>01</td>
+            </tr>
+    
+            <tr>
+                <td>Fogão</td>
+                <td>02</td>
+                <td>24</td>
+                <td>12</td>
+                <td>03</td>
+                <td>53</td>
+                <td>08</td>
+                <td>05</td>
+                <td>05</td>
+                <td>03</td>
+                <td>01</td>
+                <td>06</td>
+                <td>01</td>
+            </tr>
+    
+            <tr>
+                <td>AC</td>
+                <td>02</td>
+                <td>24</td>
+                <td>12</td>
+                <td>03</td>
+                <td>53</td>
+                <td>08</td>
+                <td>05</td>
+                <td>05</td>
+                <td>03</td>
+                <td>01</td>
+                <td>06</td>
+                <td>01</td>
+            </tr>
+        </tbody>
+    
+    
+        </table>
+</div>
+</body>
+</html>
